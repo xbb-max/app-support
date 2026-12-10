@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Account deletion information for Cora AI, developed by App 360 Studio.">
+  <meta name="theme-color" content="#000000">
+  <title>Delete Your Cora AI Account | App 360 Studio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: #fff; background: #000; line-height: 1.5; }
+    main { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px 20px; }
+    .content { width: 100%; max-width: 500px; background: #1a1a1a; border-radius: 12px; padding: 40px; box-shadow: 0 4px 20px #0008; }
+    .brand { margin: 0 0 8px; text-align: center; font-size: 14px; font-weight: 600; color: #ddd; }
+    h1 { font-size: 32px; line-height: 1.2; font-weight: 600; margin: 0 0 12px; text-align: center; letter-spacing: -.6px; }
+    .developer { margin: 0 0 24px; font-size: 13px; text-align: center; color: #aaa; }
+    a { color: inherit; text-underline-offset: 3px; }
+    a:hover { color: #fff; }
+    .warning { color: #ff7777; font-size: 14px; text-align: center; margin: 0 0 24px; padding: 12px; background: #ff444419; border-radius: 8px; }
+    .notice { padding: 14px 16px; background: #252525; border: 1px solid #3a3a3a; border-radius: 8px; margin: 0 0 24px; color: #ccc; font-size: 13px; }
+    .notice strong { display: block; color: #fff; margin-bottom: 5px; }
+    fieldset { margin: 0; padding: 0; border: 0; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .group { display: flex; flex-direction: column; gap: 8px; }
+    label { font-size: 14px; font-weight: 500; color: #ccc; }
+    input { width: 100%; min-width: 0; padding: 12px 16px; background: #2a2a2a; border: 1px solid #3a3a3a; border-radius: 8px; color: #fff; font: inherit; font-size: 16px; }
+    input::placeholder { color: #aaa; }
+    .code-row { display: flex; gap: 12px; }
+    button, .email-button { border-radius: 8px; color: white; font: inherit; font-weight: 600; font-size: 14px; text-align: center; }
+    .code-button { flex-shrink: 0; padding: 12px 20px; background: #333; border: 1px solid #444; white-space: nowrap; }
+    .delete-button { width: 100%; padding: 16px; background: #f44; border: none; font-size: 16px; margin-top: 16px; }
+    :disabled { opacity: .5; cursor: not-allowed; }
+    .help { margin: 10px 0 24px; color: #aaa; font-size: 12px; text-align: center; }
+    .request { border-top: 1px solid #383838; padding-top: 24px; }
+    h2 { margin: 0 0 10px; font-size: 17px; font-weight: 600; }
+    .request p, details p { color: #bbb; font-size: 13px; margin: 0 0 14px; }
+    .email-button { display: block; width: 100%; padding: 13px 16px; background: #333; border: 1px solid #555; text-decoration: none; transition: background .15s; }
+    .email-button:hover { background: #444; }
+    .email-address { display: block; margin-top: 10px; text-align: center; overflow-wrap: anywhere; font-size: 12px; color: #bbb; }
+    .mail-note { font-size: 12px!important; margin: 12px 0 0!important; color: #aaa!important; }
+    details { border-top: 1px solid #383838; margin-top: 24px; padding-top: 18px; }
+    summary { font-size: 13px; font-weight: 500; cursor: pointer; color: #ddd; }
+    details p { margin: 12px 0 0; }
+    footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-top: 28px; font-size: 12px; color: #aaa; }
+    :focus-visible { outline: 2px solid #ff7777; outline-offset: 4px; }
+    @media (max-width: 640px) { main { padding: 24px 16px; } .content { padding: 28px 24px; } h1 { font-size: 26px; } .code-row { flex-direction: column; } .code-button { width: 100%; } }
+    @media (prefers-reduced-motion: reduce) { * { transition: none!important; } }
+    [hidden] { display: none !important; }
+    .help.error { color: #ff8888; }
+    .success { border-color: #47765a; background: #1e2b23; }
+    .success p { font-size: 14px; color: #c8dece; }
+    dialog { width: min(400px, calc(100% - 32px)); padding: 28px; border: 1px solid #444; border-radius: 12px; background: #1a1a1a; color: #fff; }
+    dialog::backdrop { background: #000c; }
+    dialog p { font-size: 14px; color: #ccc; }
+    .dialog-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .dialog-actions button { flex: 1; width: auto; margin: 0; padding: 12px; }
+    input:focus { border-color: #888; }
+  </style>
+</head>
+<body>
+<main>
+  <article class="content" aria-labelledby="page-title">
+    <p class="brand">Cora AI</p>
+    <h1 id="page-title">Delete Your Account</h1>
+    <p class="developer">Developed by <a href="https://play.google.com/store/apps/developer?id=App+360+Studio">App 360 Studio</a></p>
+    <p class="warning">Account deletion is a permanent action. Please review what will be deleted before confirming your request.</p>
+    
+    <form id="demo-form" novalidate>
+    <fieldset id="fields" aria-label="Account deletion">
+      <div class="group">
+        <label for="phone">Phone number</label>
+        <input id="phone" type="tel" maxlength="24" autocomplete="off" placeholder="Enter your registered phone number">
+      </div>
+      <div class="group">
+        <label for="code">Verification code</label>
+        <div class="code-row">
+          <input id="code" disabled type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="Enter verification code">
+          <button id="send-code" class="code-button" type="button">Get code</button>
+        </div>
+      </div>
+      <button id="verify" class="delete-button" type="submit" disabled>Verify &amp; delete account</button>
+    </fieldset>
+    <p id="feedback" class="help" role="status" aria-live="polite"></p>
+    </form>
+    <dialog id="success" class="success" aria-labelledby="success-title">
+      <h2 id="success-title">Account deleted successfully</h2>
+      <button id="restart" class="code-button" type="button" autofocus>Done</button>
+    </dialog>
+    <dialog id="confirmation" aria-labelledby="confirm-title" aria-describedby="confirm-description">
+      <h2 id="confirm-title">Confirm deletion</h2>
+      <p id="confirm-description">Are you sure you want to delete your Cora AI account?</p>
+      <div class="dialog-actions"><button id="cancel" class="code-button" type="button" autofocus>Cancel</button><button id="confirm-delete" class="delete-button" type="button">Delete account</button></div>
+    </dialog>
+    <section class="request" aria-labelledby="request-title">
+      <h2 id="request-title">Request deletion by email</h2>
+      <p>Email your request for Cora AI to App 360 Studio using the contact address listed in the app’s privacy policy. Include your registered account identifier so the developer can identify the account.</p>
+      <a class="email-button" href="mailto:xingbeibei2006@163.com?subject=Cora%20AI%20Account%20Deletion%20Request&amp;body=Hello%20App%20360%20Studio%2C%0A%0AI%20would%20like%20to%20request%20deletion%20of%20my%20Cora%20AI%20account.%0A%0ARegistered%20account%20identifier%3A%20%5BPlease%20enter%20your%20account%20email%20or%20phone%20number%5D%0A%0APlease%20confirm%20the%20identity%20verification%20steps%2C%20the%20data%20that%20will%20be%20deleted%2C%20any%20data%20retained%20and%20for%20how%20long%2C%20and%20the%20expected%20processing%20time.%0A%0AThank%20you.">Write deletion request</a>
+      <a class="email-address" href="mailto:xingbeibei2006@163.com">xingbeibei2006@163.com</a>
+      <p class="mail-note">Opens your email app. You must send the email yourself; clicking this link does not submit a request or delete your account. Never include your password or verification codes.</p>
+    </section>
+    <details>
+      <summary>What happens to my data?</summary>
+      <p>Before confirming deletion, ask App 360 Studio which account data will be deleted, whether any data must be retained, the retention period, and the expected processing time. This page does not confirm that any data has been deleted.</p>
+      <p>For information about data handling, read the <a href="https://xbb-max.github.io/app-support/coraai-privacy-policy-en.html">Cora AI Privacy Policy</a>.</p>
+    </details>
+    <footer>
+      <a href="https://xbb-max.github.io/app-support/coraai.html">Cora AI Home</a>
+      <a href="https://xbb-max.github.io/app-support/coraai-privacy-policy-en.html">Privacy Policy</a>
+      <a href="https://play.google.com/store/apps/details?id=ai.coralink.app">Google Play</a>
+    </footer>
+  </article>
+</main>
+<script>
+(() => {
+  'use strict';
+  const get = id => document.getElementById(id);
+  const form = get('demo-form'), phone = get('phone'), code = get('code');
+  const send = get('send-code'), verify = get('verify'), feedback = get('feedback');
+  const dialog = get('confirmation');
+  let sentPhone = '', timer = null, remaining = 0;
+  const normalizedPhone = () => phone.value.trim().replace(/[\s()-]/g, '');
+  function message(text, error = false) {
+    feedback.textContent = text;
+    feedback.classList.toggle('error', error);
+  }
+  function stopTimer() {
+    clearInterval(timer); timer = null; remaining = 0;
+    send.disabled = false; send.textContent = 'Get code';
+  }
+  function invalidate() {
+    sentPhone = ''; code.value = ''; code.disabled = true; verify.disabled = true;
+    stopTimer(); message('');
+  }
+  phone.addEventListener('input', invalidate);
+  code.addEventListener('input', () => {
+    code.value = code.value.replace(/[^0-9]/g, '').slice(0, 6);
+    verify.disabled = !sentPhone || code.value.length !== 6;
+  });
+  send.addEventListener('click', () => {
+    const value = normalizedPhone();
+    if (!/^\+?[1-9][0-9]{6,14}$/.test(value)) {
+      message('Enter a valid phone number (7–15 digits, optional + prefix).', true);
+      phone.focus(); return;
+    }
+    sentPhone = value; code.value = ''; code.disabled = false; verify.disabled = true;
+    code.focus(); remaining = 30; send.disabled = true;
+    send.textContent = 'Resend in ' + remaining + 's';
+    timer = setInterval(() => {
+      remaining -= 1;
+      if (remaining <= 0) stopTimer();
+      else send.textContent = 'Resend in ' + remaining + 's';
+    }, 1000);
+  });
+  function validCode() {
+    if (!sentPhone || normalizedPhone() !== sentPhone) {
+      message('Get a code for this phone number first.', true); return false;
+    }
+    if (!/^\d{6}$/.test(code.value)) {
+      message('Enter your six-digit verification code.', true); code.focus(); return false;
+    }
+    return true;
+  }
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (validCode()) { message(''); dialog.showModal(); }
+  });
+  get('cancel').addEventListener('click', () => dialog.close());
+  get('confirm-delete').addEventListener('click', () => {
+    if (!validCode()) { dialog.close(); return; }
+    stopTimer(); dialog.close(); form.reset(); sentPhone = '';
+    code.disabled = true; verify.disabled = true; form.hidden = true;
+    get('success').showModal();
+  });
+  get('restart').addEventListener('click', () => get('success').close());
+  get('success').addEventListener('close', () => {
+    invalidate(); form.reset(); form.hidden = false; phone.focus();
+  });
+  window.addEventListener('pagehide', stopTimer);
+})();
+</script>
+</body>
+</html>
